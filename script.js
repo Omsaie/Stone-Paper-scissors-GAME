@@ -4,7 +4,7 @@ let computerScore=0;
 const choices= document.querySelectorAll('.choice');
     const computerChoice= ()={
         const options=['rock', 'paper', 'scissors'];
-        Math.f
+        Math.random();
 
     }
 
@@ -20,4 +20,5 @@ choices.forEach((choice)=>{
         console.log("choice was clicked",userChoice);
         playGame(userChoice)
     });
+
 });
